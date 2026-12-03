@@ -1,0 +1,15 @@
+CHANGELOG
+
+2026-12-03
+- Rebuilt the Stations gauge from one proportional radius with accessible category and no-data states.
+- Fixed 24-hour history/delta consistency, Trends and Compare layouts, map labels/framing, and Settings date/copy behavior.
+- Added per-station data status, shared refresh state, heatmap readout, Records quick filters, current-only comparison sharing, and once-only What's new notes.
+- Preserved the previous-seven-days Records boundary and real portal data only; no Records export is provided.
+
+2026-11-30
+- Saved readings remain visible while refreshes run; refresh failures are shown explicitly.
+- Compare loads its station data when opened.
+- Chart and map rendering avoids some repeated work; no measured speed improvement is claimed.
+- Map framing keeps station markers clear of the on-map controls.
+- Settings/About displays the generated app version name and build code.
+- Records remain limited to the previous seven days and cannot be exported.
