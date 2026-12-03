@@ -1,0 +1,19 @@
+CL AQI ANDROID - THIRD-PARTY NOTICES
+
+This app includes open-source Android and Kotlin libraries. The release APK includes a dependency inventory at assets/THIRD_PARTY_LICENSES.txt. The inventory identifies resolved components and their reported license names and URLs. Component terms remain those of their respective licensors.
+
+Notable components include:
+
+- AndroidX and Jetpack Compose: Apache License 2.0
+- Kotlin and kotlinx.coroutines: Apache License 2.0
+- Retrofit: Apache License 2.0
+- osmdroid: Apache License 2.0
+- Bouncy Castle (direct-distribution flavor): Bouncy Castle Licence
+- Glance's external protobuf component: BSD 3-Clause License
+
+License references:
+- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- BSD 3-Clause License: https://opensource.org/licenses/BSD-3-Clause
+- Bouncy Castle Licence: https://www.bouncycastle.org/licence.html
+
+Map data is © OpenStreetMap contributors and is made available under the Open Database License (ODbL) 1.0. Map data attribution and tile service terms are separate. See https://www.openstreetmap.org/copyright and https://operations.osmfoundation.org/policies/tiles/.

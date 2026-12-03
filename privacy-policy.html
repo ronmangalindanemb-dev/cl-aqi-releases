@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CL AQI Privacy Policy</title>
+</head>
+<body>
+  <main>
+    <h1>CL AQI Privacy Policy</h1>
+    <p>Last reviewed: December 2, 2026. Application packages: Play <code>cl.aqi.r3</code>; direct <code>cl.aqi.r3.direct</code> by default. Contact: <a href="mailto:ronmangalindan.emb@gmail.com">ronmangalindan.emb@gmail.com</a>.</p>
+
+    <h2>Who operates this app</h2>
+    <p>CL AQI is independently developed. It is not affiliated with or endorsed by EMB, DENR, or a government agency.</p>
+
+    <h2>Information the app handles</h2>
+    <p>The app has no user account, advertising, or analytics. It does not ask for a name, email address, phone number, or device location, and it does not use a location permission. The station locations shown on the map are fixed monitoring-station coordinates, not the user's location.</p>
+    <p>To display public readings, the app sends HTTPS requests to the EMB Region 3 online air-quality monitoring API at <code>embr3-onlinesystems.cloud</code>. Requests identify the public station and pollutant data requested. A network connection necessarily exposes the device's source IP address to the API host and its hosting or network providers. The app does not receive or store that IP address. An attempt to fetch <code>https://embr3-onlinesystems.cloud/privacy-policy</code> returned HTTP 404 on 2026-11-24; this does not establish that no other policy exists. The API host's server-side logging, retention, and deletion practices have not been independently verified; ask the provider for current details.</p>
+    <p>The direct-distribution build checks for updates at app start no more than once every 12 hours and when the user selects Check for updates. It contacts GitHub Releases at <code>github.com</code> for <code>latest.json</code> and the APK; GitHub may redirect downloads to an asset host under <code>*.githubusercontent.com</code>. The exact redirect chain for this repository has not yet been verified because no release has been published. These requests expose the device's source IP address and requested release files to GitHub and any asset host in the redirect; host-side logging and retention have not been independently verified. An optional fallback manifest must use an allowed GitHub HTTPS host. No account, device identifier, location, token, or credentials are sent by the updater. The Play build contains no self-updater and obtains updates through Google Play. No update polling runs in the background. The direct build declares Android's <code>REQUEST_INSTALL_PACKAGES</code> permission and directs the user to its per-app install setting only when the user attempts an update; Android still requires the user to confirm installation.</p>
+    <p>The app may show readings already cached on the device while updating them. Cached readings are not represented as live; the app retains their reading/check times and shows an updating or refresh-error state where applicable. Some history is fetched when a screen needs it and cached locally. The app has no user account and does not transmit a user-selected station profile.</p>
+    <p>The map requests tiles from <code>tile.openstreetmap.org</code>. Tile requests reveal the source IP address and requested tile coordinates to the tile service. The <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation privacy policy</a>, reviewed November 30, 2026, says network access data such as IP addresses are used for network operations and abuse prevention, with access limited to operations personnel; tiles are served through a global cache network. The policy separately says Piwik IP addresses are shortened to two bytes and detailed usage information is retained for 180 days, but it does not identify that as a tile-request-log retention period. No specific tile-request retention period is published or independently verified. The app requests only tiles for the current map viewport; it does not use device location and does not prefetch or provide an offline map.</p>
+
+    <h2>Data stored on the device</h2>
+    <ul>
+      <li>Room stores cached public air-quality readings and history for display and offline continuity. The Records screen and its data-layer result are limited to the previous seven days; Records cannot be exported.</li>
+      <li>DataStore stores preferences such as theme, language, selected station and pollutant, map filters, comparison settings, alert settings, and animation preference.</li>
+      <li>osmdroid stores a bounded map-tile cache in the app cache directory.</li>
+      <li>A share-card image may be created temporarily in the app cache when the user explicitly shares a card.</li>
+    </ul>
+    <p>Changing the application package to <code>cl.aqi.r3</code> creates a separate Android app
+    identity. The previous package and the renamed package install side by side until the previous
+    package is uninstalled. App-local DataStore, widgets and shortcuts start fresh after installing
+    the renamed package.</p>
+    <p>The Play and direct builds also use separate package identities by default and can be installed side by side. They do not share app data, settings, widgets, or update history. Updates within the same flavor/package and signing identity use Android's normal in-place update behavior.</p>
+    <p>These items are stored on the device. Clearing app storage or uninstalling the app removes app-local data. Backup is disabled, and Android backup and data-extraction rules exclude app data.</p>
+
+    <h2>Notifications</h2>
+    <p>Notifications are optional. On Android 13 and later, Android requires the <code>POST_NOTIFICATIONS</code> permission before the app can post notifications. Alert preferences are stored locally. Enabled alert and widget refresh work may contact the reading API in the background no more frequently than hourly, subject to Android scheduling and network constraints. A daily digest is scheduled separately. Background refresh work is skipped or cancelled when the app becomes visible; WorkManager may defer runs, and notifications may therefore be delayed or missed.</p>
+
+    <h2>External apps</h2>
+    <p>If the user chooses an email, maps, or share action, Android opens the selected external app with the requested content. The user controls whether to send or share it. This app does not automatically send an email or a share card.</p>
+
+    <h2>Security</h2>
+    <p>The app configures HTTPS for the API and map tiles and blocks cleartext traffic in its network security configuration. Android's normal TLS certificate validation is used; certificate pinning is not implemented. No network capture or independent server audit has been performed.</p>
+
+    <h2>Children</h2>
+    <p>The app is not designed or marketed specifically for children.</p>
+
+    <h2>Changes and contact</h2>
+    <p>This policy must be updated if the app, its SDKs, endpoints, or provider practices change. Questions and privacy requests: <a href="mailto:ronmangalindan.emb@gmail.com">ronmangalindan.emb@gmail.com</a>.</p>
+
+    <h2>Sources and attribution</h2>
+    <p>Air-quality data: EMB Region 3 online air-quality monitoring portal. Direct-flavor updates: GitHub Releases at <code>github.com</code> and GitHub asset hosts under <code>*.githubusercontent.com</code>; the exact redirect chain is pending live verification. Optional fallback manifests are restricted to the same HTTPS host allowlist. Map data: OpenStreetMap contributors, ODbL 1.0. Tile service: <a href="https://tile.openstreetmap.org/">tile.openstreetmap.org</a>. OpenStreetMap attribution and tile-use terms: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap copyright</a> and <a href="https://operations.osmfoundation.org/policies/tiles/">tile usage policy</a>.</p>
+  </main>
+</body>
+</html>
